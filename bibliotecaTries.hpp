@@ -75,6 +75,10 @@ bool temFilhos(noTrie* no){
 }
 
 bool buscaPalavraTrie(noTrie* r,string palavra){
+    if(!verificarAlfabetico(palavra)){
+        return false;
+    }
+
     noTrie** noAtual = &r;
     for(int i=0;palavra[i]!='\0';i++){
         char letraAtual = maiuscula(palavra[i]);

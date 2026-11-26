@@ -49,8 +49,13 @@ int main(){
             case 4:
                 cout << "Insira a palavra a ser removida da Trie\n";
                 cin >> palavra;
-                removePalavraTrie(&raiz, palavra);
-                cout << "Palavra removida!\n";
+                if(buscaPalavraTrie(raiz, palavra)){
+                    removePalavraTrie(&raiz, palavra);
+                    cout << "Palavra removida!\n";
+                }
+                else{
+                    cout << "A palavra inserida nao esta na Trie\n";
+                }
             break;
             case 5:
                 cout << "Palavras da Trie:\n";
