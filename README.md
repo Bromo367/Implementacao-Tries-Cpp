@@ -5,5 +5,6 @@ As funções desenvolvidas foram:
 - Busca de Sequências;
 - Remoção de palavras;
 - Listagem de palavras.
+
 Para compilar o programa, basta usar o comando "g++ menuTries.cpp -o menuTries.exe" e o arquivo exe será criado, a partir disto basta abrir ele normalmente.
 
